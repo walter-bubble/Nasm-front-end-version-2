@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NASMS – Government Loans</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../shared/shared.css">
+  <link rel="stylesheet" href="../shared/nav.css">
+  <link rel="stylesheet" href="../shared/footer.css">
+  <link rel="stylesheet" href="loans.css">
+</head>
+<body>
+  <div id="nav-container"></div>
+
+  <main class="section">
+    <div class="section-inner">
+      <div class="section-label">Financial Services</div>
+      <h2 class="section-title animate">Government Loan Programs</h2>
+      <p class="section-sub animate">Access affordable credit designed to support agricultural growth and food security.</p>
+
+     <p id="loadingPackages">Loading available loan packages...</p>
+    
+<div class="loans-grid" id="loanPackagesContainer">
+</div>
+      <!-- My Applications -->
+      <div class="dash-panel" style="margin-top:36px;">
+        <h3>My Loan Applications</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Loan Type</th><th>Amount</th><th>Applied</th><th>Status</th><th>Due Date</th></tr>
+            </thead>
+
+            <tbody id="loanTableBody">
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Apply Modal -->
+  <div class="modal-overlay" id="applyModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="modalTitle">Apply for Loan</h3>
+        <button class="modal-close" onclick="closeApplyModal()"><i class="fa fa-times"></i></button>
+      </div>
+      <div class="form-group" style="margin-top:14px;">
+        <label>Purpose</label>
+        <textarea id="loanPurpose" rows="3" placeholder="Brief description of how you will use the funds…"></textarea>
+      </div>
+      <button class="btn-full" style="margin-top:20px;" onclick="submitLoan()">
+        <i class="fa fa-paper-plane"></i> Submit Application
+      </button>
+    </div>
+  </div>
+
+  <div id="footer-container"></div>
+  <script src="../shared/nav.js"></script>
+  <script src="../shared/footer.js"></script>
+  <script src="loans.js"></script>
+</body>
+</html>
